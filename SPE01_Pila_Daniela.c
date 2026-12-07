@@ -20,7 +20,7 @@ void mi_manejador(int s) {
 
 int main(int argc, char *argv[]) {
 
-    // Validar argumentos
+    
     if (argc != 2) {
         printf("Uso: ./temporizador segundos\n");
         return 1;
